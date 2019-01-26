@@ -17,3 +17,8 @@ cd foldername
 npm install
 npm run dev
 ```
+
+# Install vue-router
+```
+npm install --save vue-router
+```
