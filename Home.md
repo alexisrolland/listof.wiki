@@ -22,3 +22,8 @@ npm run dev
 ```
 npm install --save vue-router
 ```
+
+# Install vuex
+```
+npm install --save vuex
+```
