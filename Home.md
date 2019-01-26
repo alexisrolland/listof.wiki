@@ -1,4 +1,4 @@
-Just some personal notes to get started with Vue.js.
+Just some personal notes to get started with **Vue.js**.
 
 # Install npm
 ```
