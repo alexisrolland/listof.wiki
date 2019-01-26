@@ -1,4 +1,11 @@
-Just some personal notes for later reference.
+Just some personal notes to get started with Vue.js.
 
-Install `npm`: `sudo apt install nodejs npm`
-Install `vue-cli`: `sudo apt install nodejs npm`
+# Install npm
+```
+sudo apt install nodejs npm
+```
+
+# Install vue-cli
+```
+sudo apt install nodejs npm
+```
