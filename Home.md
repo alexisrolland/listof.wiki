@@ -9,3 +9,8 @@ sudo apt install nodejs npm
 ```
 sudo apt install nodejs npm
 ```
+
+# Install project template
+```
+vue init webpack-simple foldername
+```
