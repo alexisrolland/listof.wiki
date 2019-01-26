@@ -27,6 +27,12 @@ vue-router is required to change vue components based on the URLs
 npm install --save vue-router
 ```
 
+# Install vue-resource
+vue-resourceis required to send http requests
+```
+npm install --save vue-resource
+```
+
 # Install vuex
 vuex is required to manage vue application state (data)
 ```
