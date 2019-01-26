@@ -1,6 +1,6 @@
 Just some personal notes to get started with **Vue.js**.
 
-# Install npm
+# Install nodejs and npm
 ```
 sudo apt install nodejs npm
 ```
@@ -13,4 +13,7 @@ sudo apt install nodejs npm
 # Install project template
 ```
 vue init webpack-simple foldername
+cd foldername
+npm install
+npm run dev
 ```
