@@ -22,19 +22,24 @@ npm run dev
 ```
 
 # Install vue-router
-vue-router is required to change vue components based on the URLs
+vue-router is required to change vue components based on the URLs and their parameters
 ```
 npm install --save vue-router
 ```
 
 # Install vue-resource
-vue-resourceis required to send http requests
+vue-resource is required to send http requests and use `$http` object
 ```
 npm install --save vue-resource
 ```
 
 # Install vuex
-vuex is required to manage vue application state (data)
+vuex is required to manage vue application state (data) in the application store
 ```
 npm install --save vuex
+```
+
+# Run web application
+```
+npm run dev
 ```
