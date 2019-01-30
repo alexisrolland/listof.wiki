@@ -9,7 +9,7 @@ sudo apt install nodejs npm
 # Install vue-cli
 vue-cli is required to create a project template
 ```
-npm install vue-cli
+sudo npm install -g vue-cli
 ```
 
 # Install project template
