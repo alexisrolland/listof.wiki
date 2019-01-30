@@ -13,10 +13,11 @@ sudo npm install -g vue-cli
 ```
 
 # Install project template
-webpack-simple is the project template
+webpack-simple is the project template, also install npm dependencies in the project folder
 ```
 vue init webpack-simple foldername
 cd foldername
+npm install
 ```
 
 # Install vue-router
