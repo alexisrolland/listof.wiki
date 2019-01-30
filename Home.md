@@ -17,7 +17,6 @@ webpack-simple is the project template
 ```
 vue init webpack-simple foldername
 cd foldername
-npm install
 ```
 
 # Install vue-router
