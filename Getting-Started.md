@@ -29,8 +29,6 @@ $ sudo apt install docker-compose
 ```
 
 
----
-
 
 # Setup Your Instance
 
@@ -107,8 +105,6 @@ $ cd listof
 $ docker-compose build --no-cache
 ```
 
-
----
 
 
 # Run Your Instance
