@@ -49,8 +49,6 @@ The `user` table stores authentication information of the users registered in Li
 </table>
 
 
----
-
 
 # User Group
 User groups define a set of users who can access a common set of Lists of values. The user group concept is used to manage row level security on the data which means users can only see the Lists which belong to their groups. When a user group is created in the `user_group` table, a new user group role `user_group_<id>` is created in the `pg_roles` table.
@@ -80,8 +78,6 @@ User groups define a set of users who can access a common set of Lists of values
   </tr>
 </table>
 
-
----
 
 
 # User Group User
