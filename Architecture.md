@@ -3,6 +3,12 @@
 
 ## Components
 - [Database](#database)
+- [GraphQL API](#graphql-api)
+- [Flask API](#flask-api)
+- [Web Application](#web-application)
+- [Web Server](#web-server)
+
+
 
 # Database
 The database `listof` is powered by the amazing [PostgreSQL 11.0](https://www.postgresql.org). It runs in a Docker container named `listof-db` and stores its data in a Docker volume named `listof-db-volume`. The database itself uses two schemas:
