@@ -2,12 +2,12 @@
 ![Data Model](https://github.com/alexisrolland/listof/blob/master/doc/data_model.png)
 
 ## Concepts
-- [Lists](/pages/datasources)
-- [Attributes](/pages/indicators)
-- [Data types](/pages/batchesandsessions)
-- [Users and user groups](/pages/usersandusergroups)
-- [Roles and permissions](/pages/rolesandpermissions)
-- [Database triggers](/pages/rolesandpermissions)
+- [Lists](#lists)
+- [Attributes](#attributes)
+- [Data types](#data-types)
+- [Users and user groups](#users-and-user-groups)
+- [Roles and permissions](#roles-and-permissions)
+- [Database triggers](#database-triggers)
 
 
 
