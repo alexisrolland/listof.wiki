@@ -1,2 +1,3 @@
 # Architecture Diagram
-![Architecture Diagram](/master/doc/architecture.png)
+![Architecture Diagram](/doc/architecture.png)
+
