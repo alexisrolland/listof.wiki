@@ -5,8 +5,6 @@
 - [Lists](#lists)
 - [Attributes](#attributes)
 - [Data types](#data-types)
-- [Users and user groups](#users-and-user-groups)
-- [Roles and permissions](#roles-and-permissions)
 - [Database triggers](#database-triggers)
 
 
