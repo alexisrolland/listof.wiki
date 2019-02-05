@@ -1,6 +1,9 @@
 # Architecture Diagram
 ![Architecture Diagram](https://github.com/alexisrolland/listof/blob/master/doc/architecture.png)
 
+## Components
+- [Database](/Architecture#database)
+
 # Database
 The database `listof` is powered by the amazing [PostgreSQL 11.0](https://www.postgresql.org). It runs in a Docker container named `listof-db` and stores its data in a Docker volume named `listof-db-volume`. The database itself uses two schemas:
 * The `base` schema stores the meta data used to manage list of values in the application (user friendly names of tables and columns, permissions tables, triggers, etc...).
