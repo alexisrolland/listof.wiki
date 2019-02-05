@@ -111,6 +111,35 @@ Attributes are used to describe values of a list. When creating an attribute, a 
 
 
 # Data Types
+Data types are used to describe which data type should be the column created in the list table when creating an attribute.
+
+**Table:** `sys_data_type`<br/>
+<table>
+  <tr>
+    <th>Attribute</th><th>Type</th><th>Description</th>
+  </tr>
+  <tr>
+    <td>id</td><td>Integer</td><td>Unique identifier of the data type, used as a primary key.</td>
+  </tr>
+  <tr>
+    <td>name</td><td>Text</td><td>Name of the data type according to the data types supported in PostgreSQL.</td>
+  </tr>
+  <tr>
+    <td>created_date</td><td>Timestamp</td><td>Record created date.</td>
+  </tr>
+  <tr>
+    <td>updated_date</td><td>Timestamp</td><td>Record last updated date.</td>
+  </tr>
+  <tr>
+    <td>created_by_id</td><td>Integer</td><td>Foreign key of the user table, to indicate which user created the record.</td>
+  </tr>
+  <tr>
+    <td>updated_by_id</td><td>Integer</td><td>Foreign key of the user table, to indicate which user updated the record.</td>
+  </tr>
+  <tr>
+    <td>user_group_id</td><td>Integer</td><td>Foreign key of the user_group table, to indicate to which user group the record belongs to.</td>
+  </tr>
+</table>
 
 **List of Data Types**
 <table>
