@@ -112,6 +112,46 @@ Attributes are used to describe values of a list. When creating an attribute, a 
 
 # Data Types
 
+**List of Data Types**
+<table>
+  <tr>
+    <th>id</th><th>name</th>
+  </tr>
+  <tr>
+    <td>1</td><td>bigint</td>
+  </tr>
+  <tr>
+    <td>2</td><td>boolean</td>
+  </tr>
+  <tr>
+    <td>3</td><td>char</td>
+  </tr>
+  <tr>
+    <td>4</td><td>date</td>
+  </tr>
+  <tr>
+    <td>5</td><td>decimal</td>
+  </tr>
+  <tr>
+    <td>6</td><td>integer</td>
+  </tr>
+  <tr>
+    <td>7</td><td>real</td>
+  </tr>
+  <tr>
+    <td>8</td><td>smallint</td>
+  </tr>
+  <tr>
+    <td>9</td><td>text</td>
+  </tr>
+  <tr>
+    <td>10</td><td>timestamp</td>
+  </tr>
+  <tr>
+    <td>11</td><td>varchar</td>
+  </tr>
+</table>
+
 
 
 # Users and User Groups
