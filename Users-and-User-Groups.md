@@ -1,3 +1,4 @@
+# Work In Progress
 # User
 The `user` table stores authentication information of the users registered in ListOf. It is also used to automate database roles management in PostgreSQL. When a user is created in the `user` table, the following operations are triggered:
 * A new user role `user_<id>` is created in the `pg_roles` table.
