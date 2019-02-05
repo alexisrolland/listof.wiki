@@ -1,2 +1,2 @@
 # Architecture Diagram
-![Architecture Diagram](/blob/master/doc/architecture.png)
+![Architecture Diagram](https://github.com/alexisrolland/listof/blob/master/doc/architecture.png)
