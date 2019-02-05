@@ -1,3 +1,4 @@
+# Work In Progress
 # Roles
 Roles and permissions are managed using the internal PostgreSQL role concepts. ListOf uses two roles which define to which database objects users can access to (object-level security).
 
