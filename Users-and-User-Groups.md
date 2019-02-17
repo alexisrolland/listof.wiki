@@ -1,8 +1,8 @@
 # User
 The `user` table stores authentication information of the users. It is also used to automate database roles management in PostgreSQL. When a user is created in the `user` table, the following operations are triggered:
 * A new user `user_<id>` is created in the `pg_roles` table.
-* Selected role (`standard`, `advanced`, `admin`) is granted to the new user `user_<id>`.
-* Default Public user group `user_group_0` is granted to the new user `user_<id>`.
+* The selected `role` is granted to the new user `user_<id>`.
+* The default Public user group `user_group_0` is granted to the new user `user_<id>`.
 
 ## Table: `user`
 <table>
@@ -19,7 +19,7 @@ The `user` table stores authentication information of the users. It is also used
     <td>password</td><td>Text</td><td>Encrypted password of the user.</td>
   </tr>
   <tr>
-    <td>role</td><td>Text</td><td>Role of the user as defined in [roles & permissions](https://github.com/alexisrolland/listof/wiki/Roles-and-Permissions).</td>
+    <td>role</td><td>Text</td><td>Role of the user as defined in roles & permissions page (standard, advanced, admin).</td>
   </tr>
   <tr>
     <td>flag_active</td><td>Boolean</td><td>Boolean value to indicate if the user is active or inactive. Inactive users cannot login to ListOf (WIP).</td>
