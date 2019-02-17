@@ -1,10 +1,9 @@
 # Data Model
-![Concepts](https://github.com/alexisrolland/listof/blob/master/doc/concepts.png)
-
-## Concepts
 - [Lists](#lists)
 - [Attributes](#attributes)
 - [Data types](#data-types)
+
+![Concepts](https://github.com/alexisrolland/listof/blob/master/doc/concepts.png)
 
 
 
