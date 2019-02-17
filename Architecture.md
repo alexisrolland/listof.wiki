@@ -12,7 +12,7 @@
 
 # Database
 The database of ListOf is named... `listof` and is powered by the amazing [PostgreSQL 11.0](https://www.postgresql.org). It runs in a Docker container named `listof-db` and stores its data in a Docker volume named `listof-db-volume`. The database itself uses two schemas:
-* The `base` schema stores the application data used to manage list of values.
+* The `base` schema stores the application data and meta-data about lists of values.
 * The `public` schema stores the actual lists of values created by users and their data.
 
 Note direct access to the database is restricted by default to avoid intrusions. In order to access it directly with a SQL client, you must run the container in development mode with the following command which opens the Docker container port:
@@ -39,7 +39,7 @@ When running the container in local development mode, the GraphiQL interactive d
 
 
 # Flask API
-The Flask API is built on top of GraphQL in order to centralize custom operations performed by the application. For instance to manage authentication, encryption, etc. It is built using [Python 3.6.6](https://www.python.org) and is powered by [Flask](http://flask.pocoo.org) and [Flask-Restplus](https://flask-restplus.readthedocs.io).
+The Flask API is built on top of GraphQL in order to centralize custom operations performed by the application. For instance to manage authentication, sessions, etc. It is built using [Python 3.6.6](https://www.python.org) and is powered by [Flask](http://flask.pocoo.org) and [Flask-Restplus](https://flask-restplus.readthedocs.io).
 
 The API runs in a Docker container named `listof-api`. When running the project locally, it is accessible on [https://localhost/listof/api/doc](https://localhost/listof/api/doc).
 
