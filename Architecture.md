@@ -11,9 +11,9 @@
 
 
 # Database
-The database `listof` is powered by the amazing [PostgreSQL 11.0](https://www.postgresql.org). It runs in a Docker container named `listof-db` and stores its data in a Docker volume named `listof-db-volume`. The database itself uses two schemas:
-* The `base` schema stores the meta data used to manage list of values in the application (user friendly names of tables and columns, permissions tables, triggers, etc...).
-* The `public` schema stores the actual lists of values and their data created by users.
+The database of ListOf is named... `listof` and is powered by the amazing [PostgreSQL 11.0](https://www.postgresql.org). It runs in a Docker container named `listof-db` and stores its data in a Docker volume named `listof-db-volume`. The database itself uses two schemas:
+* The `base` schema stores the application data used to manage list of values.
+* The `public` schema stores the actual lists of values created by users and their data.
 
 Note direct access to the database is restricted by default to avoid intrusions. In order to access it directly with a SQL client, you must run the container in development mode with the following command which opens the Docker container port:
 ```
