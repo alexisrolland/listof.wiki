@@ -10,7 +10,7 @@
 
 
 # Lists
-Lists are entities for which you can manage values. When creating a list, a new table is automatically created in the database to store its values.
+Lists are entities can create custom data structure and values. When creating a list, a new table is automatically created in the database to store its values.
 
 **Table:** `sys_list`<br/>
 <table>
