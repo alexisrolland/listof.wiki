@@ -10,7 +10,7 @@
 
 
 # Lists
-Lists are entities can create custom data structure and values. When creating a list, a new table is automatically created in the database to store its values.
+Lists are entities for which you want to manage values. When creating a list, a new **table** is automatically created in the database under the `public` schema.
 
 **Table:** `sys_list`<br/>
 <table>
@@ -49,7 +49,7 @@ Lists are entities can create custom data structure and values. When creating a 
 
 
 # Attributes
-Attributes are used to describe values of a list. When creating an attribute, a new column is automatically created in the list table.
+Attributes describe the values of a list. When creating an attribute, a new **column** is automatically created in the corresponding list table.
 
 **Table:** `sys_attribute`<br/>
 <table>
@@ -99,17 +99,14 @@ Attributes are used to describe values of a list. When creating an attribute, a 
     <td>data_type_id</td><td>Integer</td><td>Foreign key of the sys_data_type table, to indicate which data type should be the column created in the list table.</td>
   </tr>
   <tr>
-    <td>linked_list_id</td><td>Integer</td><td>Foreign key of the sys_list table, to indicate if this attribute should be a link to another list of values.</td>
-  </tr>
-  <tr>
-    <td>linked_list_attribute_id</td><td>Integer</td><td>Foreign key of the sys_attribute table, when attribute is a link to another list of values, this column is used to indicate which attribute of the linked list should be used to select the value.</td>
+    <td>linked_attribute_id</td><td>Integer</td><td>Foreign key of the sys_attribute table, when attribute is a link to another list of values, this column is used to indicate which attribute of the linked list should be used to select the value.</td>
   </tr>
 </table>
 
 
 
 # Data Types
-Data types are used to describe which data type should be the column created in the list table when creating an attribute.
+Data types are used to specify which type should be the attribute of a list, such as `text`, `integer`, `boolean`, etc... Data types values are the ones supported by PostgreSQL database.
 
 **Table:** `sys_data_type`<br/>
 <table>
