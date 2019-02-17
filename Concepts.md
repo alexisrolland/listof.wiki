@@ -122,7 +122,7 @@ Attributes describe the values of a list. When creating an attribute, a new **co
 # Data Types
 Data types are used to specify which type should be the attribute of a list, such as `text`, `integer`, `boolean`, etc... Data types values are the ones supported by PostgreSQL database.
 
-**Table:** `sys_data_type`<br/>
+## Table: `sys_data_type`<br/>
 <table>
   <tr>
     <th>Attribute</th><th>Type</th><th>Description</th>
@@ -150,7 +150,7 @@ Data types are used to specify which type should be the attribute of a list, suc
   </tr>
 </table>
 
-**List of Data Types**
+## List of Data Types
 <table>
   <tr>
     <th>id</th><th>name</th>
