@@ -1,5 +1,5 @@
 # Data Model
-![Data Model](https://github.com/alexisrolland/listof/blob/master/doc/data_model.png)
+![Concepts](https://github.com/alexisrolland/listof/blob/master/doc/concepts.png)
 
 ## Concepts
 - [Lists](#lists)
