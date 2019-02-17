@@ -5,7 +5,6 @@
 - [Lists](#lists)
 - [Attributes](#attributes)
 - [Data types](#data-types)
-- [Database triggers](#database-triggers)
 
 
 
