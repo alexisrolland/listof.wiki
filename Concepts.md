@@ -12,7 +12,7 @@
 # Lists
 Lists are entities for which you want to manage values. When creating a list, a new **table** is automatically created in the database under the `public` schema.
 
-**Table:** `sys_list`<br/>
+## Table: `sys_list`
 <table>
   <tr>
     <th>Attribute</th><th>Type</th><th>Description</th>
@@ -46,12 +46,18 @@ Lists are entities for which you want to manage values. When creating a list, a 
   </tr>
 </table>
 
+## Database Triggers
+- `list_create_list_table`: Create a new table in the `public` schema when a new list is created in the `sys_list` table.
+- `list_delete_list_table`: Drop the corresponding table from the `public` schema when a list is deleted from the `sys_list` table.
+- `list_rename_list_table`: Rename the corresponding table in the `public` schema when the name of a list is updated in the `sys_list` table.
+
+
 
 
 # Attributes
 Attributes describe the values of a list. When creating an attribute, a new **column** is automatically created in the corresponding list table.
 
-**Table:** `sys_attribute`<br/>
+## Table: `sys_attribute`
 <table>
   <tr>
     <th>Attribute</th><th>Type</th><th>Description</th>
@@ -102,6 +108,14 @@ Attributes describe the values of a list. When creating an attribute, a new **co
     <td>linked_attribute_id</td><td>Integer</td><td>Foreign key of the sys_attribute table, when attribute is a link to another list of values, this column is used to indicate which attribute of the linked list should be used to select the value.</td>
   </tr>
 </table>
+
+## Database Triggers
+- `attribute_create_list_column`: Create a new column on the list table in the `public` schema when a new attribute is created in the `sys_attribute` table.
+- `attribute_delete_list_column`: Drop the corresponding column from the list table in the `public` schema when an attribute is deleted from the `sys_attribute` table.
+- `attribute_rename_list_column`: Rename the corresponding column in the list table in the `public` schema when the name of an attribute is updated in the `sys_attribute` table.
+
+
+
 
 
 
@@ -175,15 +189,3 @@ Data types are used to specify which type should be the attribute of a list, suc
     <td>11</td><td>varchar</td>
   </tr>
 </table>
-
-
-
-# Users and User Groups
-
-
-
-# Roles and Permissions
-
-
-
-# Database Triggers
