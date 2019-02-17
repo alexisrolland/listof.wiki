@@ -1,8 +1,8 @@
 # User
 The `user` table stores authentication information of the users. It is also used to automate database roles management in PostgreSQL. When a user is created in the `user` table, the following operations are triggered:
 * A new user `user_<id>` is created in the `pg_roles` table.
-* The selected `role` is granted to the new user `user_<id>`.
-* The default Public user group `user_group_0` is granted to the new user `user_<id>`.
+* The selected `role` is granted to the new user `user_<id>` in the `pg_roles` table.
+* The default `Public` user group `user_group_0` is granted to the new user `user_<id>` in the `pg_roles` table.
 
 ## Table: `user`
 <table>
@@ -41,7 +41,7 @@ The `user` table stores authentication information of the users. It is also used
 
 
 # User Group
-User groups define a set of users who can access a common set of Lists of values. The user group concept is used to manage row level security on the data which means users can only see the Lists which belong to their groups. When a user group is created in the `user_group` table, a new user group role `user_group_<id>` is created in the `pg_roles` table.
+User groups define a set of users who can access a common scope of lists. User groups are used to manage row level security on the data, which means users can only see the lists which belong to their user groups. When a user group is created in the `user_group` table, a new user group `user_group_<id>` is created in the `pg_roles` table.
 
 ## Table: `user_group`
 <table>
@@ -71,9 +71,9 @@ User groups define a set of users who can access a common set of Lists of values
 
 
 # User Group User
-The table `user_group_user` is used to manage the assignment of users to user groups. When a user is associated to a user group in the `user_group_user` table, the user group role `user_group_<id>` is automatically granted to the `user_<id>` role in the `pg_roles` table.
+The table `user_group_user` is used to manage the assignment of users to user groups. When a user is associated to a user group in the `user_group_user` table, the user group `user_group_<id>` is automatically granted to the user `user_<id>` in the `pg_roles` table.
 
-**Table:** `user_group`<br/>
+## Table: `user_group`
 <table>
   <tr>
     <th>Attribute</th><th>Type</th><th>Description</th>
