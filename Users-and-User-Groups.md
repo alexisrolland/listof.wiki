@@ -1,4 +1,11 @@
-# User
+# Data Model
+- [Users](#users)
+- [User Groups](#user-groups)
+- [User Group User](#user-group-user)
+
+![Users](https://github.com/alexisrolland/listof/blob/master/doc/users.png)
+
+# Users
 The `user` table stores authentication information of the users. It is also used to automate database roles management in PostgreSQL. When a user is created in the `user` table, the following operations are triggered:
 * A new user `user_<id>` is created in the `pg_roles` table.
 * The selected `role` is granted to the new user `user_<id>` in the `pg_roles` table.
@@ -40,7 +47,7 @@ The `user` table stores authentication information of the users. It is also used
 
 
 
-# User Group
+# User Groups
 User groups define a set of users who can access a common scope of lists. User groups are used to manage row level security on the data, which means users can only see the lists which belong to their user groups. When a user group is created in the `user_group` table, a new user group `user_group_<id>` is created in the `pg_roles` table.
 
 ## Table: `user_group`
