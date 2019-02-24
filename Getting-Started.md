@@ -1,4 +1,4 @@
-The following page guides you step by step to setup and run ListOf in a **local development environment**. For a deployment to **production**, follow the same steps first and refer to the page [Production Deployment](/Production-Deployment) after.
+The following page guides you step by step to setup and run ListOf in a **local development environment**. For a deployment to **production**, follow the same steps and then refer to the page [Production Deployment](/Production-Deployment).
 
 # Requirements
 
