@@ -73,13 +73,6 @@ Common Name (e.g. server FQDN or YOUR name) []:localhost
 Email Address []:
 ```
 
-## Create Public & Private Keys
-Public and private keys are needed to sign the JSON Web Token used by the web application when sending http requests to the Flask API. To generate the keys, execute the following command from the root of the repository.
-```shell
-$ cd listof
-$ openssl genrsa -out private.pem 2048 && openssl rsa -in private.pem -pubout > public.pem
-```
-
 ## Create Docker Network
 This custom network is used to connect the different containers between each others.
 ```shell
