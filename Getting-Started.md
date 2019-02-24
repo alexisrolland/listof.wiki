@@ -53,7 +53,7 @@ NODE_ENV=development
 ```
 
 ## SSL Certificate
-The GraphQLAPI and the web app are served by an Nginx web server with SSL encryption (https). In order to encrypt http requests when running the project locally, you must generate a self-signed certificate and its corresponding private key. Execute the following command from the root of the repository.
+The GraphQL API and the web app are served by an Nginx web server with SSL encryption (https). In order to encrypt http requests when running the project locally, you must generate a self-signed certificate and its corresponding private key. Execute the following command from the root of the repository.
 ```shell
 $ cd listof
 $ openssl req -x509 -newkey rsa:4096 -nodes -out ./nginx/config/cert.pem -keyout ./nginx/config/key.pem -days 365
