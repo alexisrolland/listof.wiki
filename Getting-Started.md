@@ -103,11 +103,15 @@ Individual components can be accessed at the following addresses:
 * Web application: `https://localhost`
 * GraphQL API Documentation: `https://localhost/graphiql`
 
+You can connect to the application for the first time with the default `admin` user. **Make sure you change its password!**
+* Login: `admin`
+* Password: `admin`
+
 Note access to the PostgreSQL database is restricted by default to avoid intrusions. In order to access the database container directly you must run it in development mode with the following command to open its ports:
 ```shell
 $ cd listof
 $ docker-compose -f docker-compose.yml -f docker-compose.dev.yml up -d db
 ```
 Then it can be accessed at the following addresses:
-* host: `localhost`
-* port: `5432`
+* Host: `localhost`
+* Port: `5432`
