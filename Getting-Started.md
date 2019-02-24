@@ -37,28 +37,22 @@ Create a text file named `.env` at the root of the repository using the template
 
 ```ini
 # DB
-# Parameters used by listof-db container to create the PostgreSQL database
+# Parameters used by listof-db container
 POSTGRES_DB=listof
 POSTGRES_USER=postgres
 POSTGRES_PASSWORD=change_me
 
 # GRAPHQL
-# Parameters used by listof-graphql container to connect to the database
+# Parameters used by listof-graphql container
 DATABASE_URL=postgres://postgres:change_me@db:5432/listof
+SECRET_KEY=change_me
 
 # API
-# Parameters used by listof-api container for OAuth authentication
-# Github parameters
-GITHUB_CLIENT_ID=change_me
-GITHUB_CLIENT_SECRET=change_me
-
-# Google parameters
-GOOGLE_CLIENT_ID=change_me
-GOOGLE_CLIENT_SECRET=change_me
+# Parameters used by listof-api container
+HOST_NAME=https://localhost
 
 # APP
-# Parameters used by listof-app container
-HOST_NAME=https://localhost
+# Parameters used by mobydq-app container
 NODE_ENV=development
 ```
 
