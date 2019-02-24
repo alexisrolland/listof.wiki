@@ -4,7 +4,6 @@
 ## Components
 - [Database](#database)
 - [GraphQL API](#graphql-api)
-- [Flask API](#flask-api)
 - [Web Application](#web-application)
 - [Web Server](#web-server)
 
@@ -15,33 +14,18 @@ The database of ListOf is named... `listof` and is powered by the amazing [Postg
 * The `base` schema stores the application data and meta-data about lists of values.
 * The `public` schema stores the actual lists of values created by users and their data.
 
-Note direct access to the database is restricted by default to avoid intrusions. In order to access it directly with a SQL client, you must run the container in development mode with the following command which opens the Docker container port:
+Note direct access to the database is restricted by default to avoid intrusions. In order to access it directly with an SQL client, you must run the container in development mode with the following command which opens the Docker container port:
 ```
 $ cd listof
 $ docker-compose -f docker-compose.yml -f docker-compose.dev.yml up -d db
 ```
 
-When running the container in local development mode, the database is accessible on `host: localhost` and `port: 5432`.
+When running the container in local development mode, the database is accessible on host: `localhost` and port: `5432`.
 
 
 
 # GraphQL API
-GraphQL is used as a middleware on top of the database in order to facilitate CRUD operations. It is powered by the excellent [Postgraphile](https://www.graphile.org/postgraphile) which introspects the database schema to create queries and mutations. The GraphQL API runs into a Docker container named `listof-graphql`. It uses the default Postgraphile Docker image.
-
-Note access to GraphiQL interactive documentation is restricted by default to avoid intrusions. In order to access it you must run the container in development mode with the following command which opens the Docker container port:
-```
-$ cd listof
-$ docker-compose -f docker-compose.yml -f docker-compose.dev.yml up -d graphql
-```
-
-When running the container in local development mode, the GraphiQL interactive documentation is accessible at [http://localhost:5433/graphiql](http://localhost:5433/graphiql).
-
-
-
-# Flask API
-The Flask API is built on top of GraphQL in order to centralize custom operations performed by the application. For instance to manage authentication, sessions, etc. It is built using [Python 3.6.6](https://www.python.org) and is powered by [Flask](http://flask.pocoo.org) and [Flask-Restplus](https://flask-restplus.readthedocs.io).
-
-The API runs in a Docker container named `listof-api`. When running the project locally, it is accessible on [https://localhost/listof/api/doc](https://localhost/listof/api/doc).
+The GraphQL API is powered by the excellent [Postgraphile](https://www.graphile.org/postgraphile) which introspects the database schema to create queries and mutations. The GraphQL API runs into a Docker container named `listof-graphql`. It uses the default Postgraphile Docker image.
 
 
 
@@ -51,4 +35,4 @@ The web application provides a user-friendly interface to manage lists of values
 
 
 # Web Server
-Both the web application and the Flask API are served using an [Nginx](https://www.nginx.com/) web server which ensures requests are sent using SSL encryption. Nginx runs in a Docker container named `listof-nginx`.
+Both the web application and the GraphQL API are served using an [Nginx](https://www.nginx.com/) web server which ensures requests are sent using SSL encryption. Nginx runs in a Docker container named `listof-nginx`.
