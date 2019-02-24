@@ -1,4 +1,4 @@
-The following page guides you step by step to setup and run ListOf in a **local development environment**. For a deployment to **production**, follow the same steps and refer to the page [Production Deployment](/Production-Deployment).
+The following page guides you step by step to setup and run ListOf in a **local development environment**. For a deployment to **production**, follow the same steps first and refer to the page [Production Deployment](/Production-Deployment) after.
 
 # Requirements
 
@@ -33,7 +33,7 @@ $ sudo apt install docker-compose
 # Setup Your Instance
 
 ## Create Configuration File
-Create a text file named `.env` at the root of the repository using the template below. This file is used by Docker Compose to load configuration parameters into environment variables. Make sure to update the `postgres` user password for both `POSTGRES_PASSWORD` and `DATABASE_URL` parameters. Also make sure to update the values for the OAuth providers.
+Create a text file named `.env` at the root of the repository using the template below. This file is used by Docker Compose to load configuration parameters into environment variables. Make sure to update the `postgres` user password for both `POSTGRES_PASSWORD` and `DATABASE_URL` parameters as well as the GraphQL API `SECRET_KEY`.
 
 ```ini
 # DB
@@ -47,17 +47,13 @@ POSTGRES_PASSWORD=change_me
 DATABASE_URL=postgres://postgres:change_me@db:5432/listof
 SECRET_KEY=change_me
 
-# API
-# Parameters used by listof-api container
-HOST_NAME=https://localhost
-
 # APP
-# Parameters used by mobydq-app container
+# Parameters used by listof-app container
 NODE_ENV=development
 ```
 
 ## SSL Certificate
-The Flask API and the web app are served by an Nginx web server with SSL encryption (https). In order to encrypt http requests when running the project locally, you must generate a self-signed certificate and its corresponding private key. Execute the following command from the root of the repository.
+The GraphQLAPI and the web app are served by an Nginx web server with SSL encryption (https). In order to encrypt http requests when running the project locally, you must generate a self-signed certificate and its corresponding private key. Execute the following command from the root of the repository.
 ```shell
 $ cd listof
 $ openssl req -x509 -newkey rsa:4096 -nodes -out ./nginx/config/cert.pem -keyout ./nginx/config/key.pem -days 365
@@ -100,18 +96,18 @@ $ docker-compose build --no-cache
 To start all the Docker containers as deamons, go to the project root and execute the following command in your terminal window.
 ```shell
 $ cd listof
-$ docker-compose up -d db graphql api app nginx
+$ docker-compose up -d db graphql app nginx
 ```
 
 Individual components can be accessed at the following addresses:
 * Web application: `https://localhost`
-* Flask API Swagger Documentation: `https://localhost/listof/api/doc`
+* GraphQL API Documentation: `https://localhost/graphiql`
 
-Note access to GraphiQL and the PostgreSQL database is restricted by default to avoid intrusions. In order to access these containers directly, you must run them in development mode with the following command to open their ports:
+Note access to the PostgreSQL database is restricted by default to avoid intrusions. In order to access the database container directly you must run it in development mode with the following command to open its ports:
 ```shell
 $ cd listof
-$ docker-compose -f docker-compose.yml -f docker-compose.dev.yml up -d db graphql
+$ docker-compose -f docker-compose.yml -f docker-compose.dev.yml up -d db
 ```
-Then they can be accessed at the following addresses:
-* GraphiQL Documentation: `http://localhost:5433/graphiql`
-* PostgreSQL database `host: localhost`, `port: 5432`
+Then it can be accessed at the following addresses:
+* host: `localhost`
+* port: `5432`
