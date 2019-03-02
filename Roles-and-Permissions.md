@@ -1,6 +1,9 @@
 # Roles
 Roles and permissions are managed using the internal PostgreSQL roles feature. The following roles define to which database objects users can access to (object-level security).
 
+## Anonymous
+The `anonymous` role is the default role used to query the database for non-authenticated users. It grants permissions to read the lists which belong to the Public user group.
+
 ## Standard
 The `standard` role is the default role for all users who wish to manage values of a list. It grants permissions to read, write and delete records on the tables created for each list.
 
