@@ -2,9 +2,8 @@
 
 # Windows Powershell
 Create the certificate:
-* ``
 ```
-> New-SelfSignedCertificate -DnsName "localhost" -CertStoreLocation "cert:\LocalMachine\My"
+New-SelfSignedCertificate -DnsName "localhost" -CertStoreLocation "cert:\LocalMachine\My"
 ```
 
 This returns something like:
@@ -18,10 +17,10 @@ Thumbprint                                Subject
 
 Add a password, change the parameters `MyPassword` with a password of your choice in the command below:
 ```
-> $pass = ConvertTo-SecureString -String MyPassword -Force -AsPlainText
+$pass = ConvertTo-SecureString -String MyPassword -Force -AsPlainText
 ```
 
 Export the certificate in your current folder, change the `<Thumbprint>` placeholder by the value generated in the first step above:
 ```
-> Export-PfxCertificate -Cert Cert:\LocalMachine\My\<Thumbprint> -FilePath my-localhost-certif.pfx -Password $pass
+Export-PfxCertificate -Cert Cert:\LocalMachine\My\<Thumbprint> -FilePath my-localhost-certif.pfx -Password $pass
 ```
