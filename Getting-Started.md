@@ -1,5 +1,7 @@
 The following page guides you step by step to setup and run ListOf in a **local development environment** on **Linux**. For a deployment to **production**, follow the same steps and then refer to the page [Production Deployment](/Production-Deployment).
 
+* [Requirements](#requirements)
+
 # Requirements
 
 ## Install Docker
@@ -65,7 +67,7 @@ $ cd docker-openssl
 $ docker build -t docker-openssl:latest .
 
 # Run Docker container in interactive mode
-# Make sure you replace <your_path> with your target folder, this is where files will be created
+# Replace <your_path> with your target folder, this is where files will be created
 $ docker run -it --rm -v "C:\your_path:/openssl-certs" docker-openssl
 $ req -x509 -newkey rsa:4096 -nodes -out cert.pem -keyout key.pem -days 365
 ```
