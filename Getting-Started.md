@@ -1,13 +1,17 @@
 The following page guides you step by step to setup and run ListOf in a **local development environment** on **Linux**. For a deployment to **production**, follow the same steps and then refer to the page [Production Deployment](/Production-Deployment).
 
 * [Requirements](#requirements)
+** [Installation on Linux]()
+** [Installation on Windows]()
 * [Setup Your Instance](#setup-your-instance)
 * [Run Your Instance](#run-your-instance)
 
 # Requirements
+ListOf has been fully containerized with Docker to ensure easy deployment and portability. Follow the steps below to install Docker and Docker Compose on your machine.
 
-## Install Docker
-ListOf has been fully containerized with Docker to ensure easy deployment and portability. To add the Docker repository to your Linux machine, execute the following commands in a terminal window.
+## Installation on Linux
+### Install Docker
+Add the Docker repository to your Linux machine, execute the following commands in a terminal window.
 ```shell
 $ sudo apt-get update
 $ sudo apt-get install apt-transport-https ca-certificates curl software-properties-common
@@ -26,12 +30,19 @@ Add your user to the docker group to setup its permissions. **Make sure to resta
 $ sudo usermod -a -G docker <username>
 ```
 
-## Install Docker Compose
+### Install Docker Compose
 Execute the following command in a terminal window.
 ```shell
 $ sudo apt install docker-compose
 ```
 
+Once done, proceed to the following step: [Setup Your Instance](#setup-your-instance)
+
+## Installation on Windows
+### Install Docker
+Install Docker Community Edition for Windows from the followin the URL: [Docker Desktop for Windows](https://hub.docker.com/editions/community/docker-ce-desktop-windows)
+
+Once the installation is complete, proceed to the following step: [Setup Your Instance](#setup-your-instance)
 
 
 # Setup Your Instance
