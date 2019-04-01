@@ -121,22 +121,16 @@ $ docker-compose build --no-cache
 To start all the Docker containers as deamons, go to the project root and execute the following command in your terminal window.
 ```shell
 $ cd listof
-$ docker-compose up -d db graphql app nginx
+$ docker-compose up -d
 ```
 
 Individual components can be accessed at the following addresses:
 * Web application: `https://localhost`
 * GraphQL API Documentation: `https://localhost/graphiql`
+* Database:
+  * Host: `localhost`
+  * Port: `5432`
 
 You can connect to the application for the first time with the default `admin` user. **Make sure you change its password!**
 * Login: `admin`
 * Password: `admin`
-
-Note access to the PostgreSQL database is restricted by default to avoid intrusions. In order to access the database container directly you must run it in development mode with the following command to open its ports:
-```shell
-$ cd listof
-$ docker-compose -f docker-compose.yml -f docker-compose.dev.yml up -d db
-```
-Then it can be accessed at the following addresses:
-* Host: `localhost`
-* Port: `5432`
