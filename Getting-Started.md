@@ -1,15 +1,15 @@
 The following page guides you step by step to setup and run ListOf in a **local development environment** on **Linux**. For a deployment to **production**, follow the same steps and then refer to the page [Production Deployment](/Production-Deployment).
 
 * [Requirements](#requirements)
-  * [Installation on Linux](#installation-on-linux)
-  * [Installation on Windows](#installation-on-windows)
+  * [Installation on Linux](#linux)
+  * [Installation on Windows](#windows)
 * [Setup Your Instance](#setup-your-instance)
 * [Run Your Instance](#run-your-instance)
 
 # Requirements
 ListOf has been fully containerized with Docker to ensure easy deployment and portability. Follow the steps below to install Docker and Docker Compose on your machine.
 
-## Installation on Linux
+## Linux
 ### Install Docker
 Add the Docker repository to your Linux machine, execute the following commands in a terminal window.
 ```shell
@@ -36,13 +36,11 @@ Execute the following command in a terminal window.
 $ sudo apt install docker-compose
 ```
 
-Once done, proceed to the following step: [Setup Your Instance](#setup-your-instance)
-
-## Installation on Windows
-### Install Docker
-Install Docker Community Edition for Windows from the followin the URL: [Docker Desktop for Windows](https://hub.docker.com/editions/community/docker-ce-desktop-windows)
-
 Once the installation is complete, proceed to the following step: [Setup Your Instance](#setup-your-instance)
+
+## Windows
+### Install Docker
+Install Docker Community Edition for Windows from the following the URL: [Docker Desktop for Windows](https://hub.docker.com/editions/community/docker-ce-desktop-windows). Once the installation is complete, proceed to the following step: [Setup Your Instance](#setup-your-instance)
 
 
 # Setup Your Instance
@@ -67,7 +65,7 @@ SECRET_KEY=change_me
 NODE_ENV=development
 ```
 
-## SSL Certificate
+## Create SSL Certificate
 The GraphQL API and the web app are served by an Nginx web server with SSL encryption (https). In order to encrypt http requests when running the project locally, you must generate a self-signed certificate and its corresponding private key. You can do it using this docker container: https://github.com/alexisrolland/docker-openssl
 
 Execute the following commands:
