@@ -1,8 +1,8 @@
 The following page guides you step by step to setup and run ListOf in a **local development environment** on **Linux**. For a deployment to **production**, follow the same steps and then refer to the page [Production Deployment](/Production-Deployment).
 
 * [Requirements](#requirements)
-  * [Installation on Linux](#linux)
-  * [Installation on Windows](#windows)
+  * [Linux](#linux)
+  * [Windows](#windows)
 * [Setup Your Instance](#setup-your-instance)
 * [Run Your Instance](#run-your-instance)
 
