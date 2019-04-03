@@ -39,7 +39,7 @@ $ sudo apt install docker-compose
 Once the installation is complete, proceed to the following step: [Setup Your Instance](#setup-your-instance)
 
 ## Windows
-### Install Docker
+### Install Docker Desktop for Windows
 Install Docker Community Edition for Windows from the following the URL: [Docker Desktop for Windows](https://hub.docker.com/editions/community/docker-ce-desktop-windows). Once the installation is complete, proceed to the following step: [Setup Your Instance](#setup-your-instance)
 
 
