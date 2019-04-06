@@ -80,7 +80,7 @@ User groups define a set of users who can access a common scope of lists. User g
 # User Group User
 The table `user_group_user` is used to manage the assignment of users to user groups. When a user is associated to a user group in the `user_group_user` table, the user group `user_group_<id>` is automatically granted to the user `user_<id>` in the `pg_roles` table.
 
-## Table: `user_group`
+## Table: `user_group_user`
 <table>
   <tr>
     <th>Attribute</th><th>Type</th><th>Description</th>
