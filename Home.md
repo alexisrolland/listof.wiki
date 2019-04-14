@@ -8,3 +8,9 @@ All data warehousing projects face similar challenges to standardize data coming
 
 # Getting Started
 Following the Getting Started page on our Github Wiki: [Getting Started](https://github.com/alexisrolland/listof/wiki/Getting-Started).
+
+A video is also available on Youtube:
+- ListOf Setup on Linux (tbd)
+- [ListOf Setup on Windows](https://youtu.be/cOi8J6vbXt4)
+
+
