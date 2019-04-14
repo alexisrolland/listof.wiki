@@ -39,8 +39,14 @@ $ sudo apt install docker-compose
 Once the installation is complete, proceed to the following step: [Setup Your Instance](#setup-your-instance)
 
 ## Windows
-### Install Docker Desktop for Windows
+- If your computer runs on Windows Pro, install Docker Desktop for Windows.
+- If your computer runs on Windows Home, install Docker Toolbox for Windows.
+
+### Install Docker Desktop for Windows (Windows Pro)
 Install Docker Community Edition for Windows from the following the URL: [Docker Desktop for Windows](https://hub.docker.com/editions/community/docker-ce-desktop-windows). Once the installation is complete, proceed to the following step: [Setup Your Instance](#setup-your-instance)
+
+### Install Docker Toolbox for Windows (Windows Home)
+Install Docker Toolbox for Windows from the following the URL: [Docker Toolbox for Windows](https://docs.docker.com/toolbox/overview). Once the installation is complete, proceed to the following step: [Setup Your Instance](#setup-your-instance)
 
 
 # Setup Your Instance
