@@ -74,7 +74,7 @@ NODE_ENV=development
 ## Create SSL Certificate
 The GraphQL API and the web app are served by an Nginx web server with SSL encryption (https). In order to encrypt http requests when running the project locally, you must generate a self-signed certificate and its corresponding private key. You can do it using this docker container: https://github.com/alexisrolland/docker-openssl
 
-Note the files `cert.pem` and `key.pem` must be placed in the ListOf project folder: `[...]listof\nginx\config`
+Note the files `cert.pem` and `key.pem` must be placed in the ListOf project folder: `C:\your_path\listof\nginx\config`
 
 Execute the following commands:
 ```shell
