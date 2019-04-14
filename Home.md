@@ -7,7 +7,7 @@ All data warehousing projects face similar challenges to standardize data coming
 - Expose your lists of values via a web API (GraphQL) or in a database (PostgreSQL).
 
 # Getting Started
-Following the Getting Started page on our Github Wiki: [Getting Started](https://github.com/alexisrolland/listof/wiki/Getting-Started). <br>
+Follow the Getting Started page on our Github Wiki: [Getting Started](https://github.com/alexisrolland/listof/wiki/Getting-Started). <br>
 A video is also available on Youtube:
 - ListOf Setup on Linux (tbd)
 - [ListOf Setup on Windows](https://youtu.be/cOi8J6vbXt4)
