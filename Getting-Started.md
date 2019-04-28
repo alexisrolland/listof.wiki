@@ -48,7 +48,7 @@ Install Docker Community Edition for Windows from the following the URL: [Docker
 ### Install Docker Toolbox for Windows (Windows Home)
 Install Docker Toolbox for Windows from the following the URL: [Docker Toolbox for Windows](https://docs.docker.com/toolbox/overview). Once the installation is complete, proceed to the following step: [Setup Your Instance](#setup-your-instance)
 
-*Using Docker Toolbox default settings requires the project to be in the directory:* `C:/Users/<your_user>/`
+**Using Docker Toolbox default settings requires the project to be in the directory:** `C:/Users/<your_user>/`
 
 
 
