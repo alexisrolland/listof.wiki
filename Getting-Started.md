@@ -138,11 +138,52 @@ $ docker-compose up -d
 ```
 
 Individual components can be accessed at the following addresses:
-* Web application: `https://localhost`
-* GraphQL API Documentation: `https://localhost/graphiql`
-* Database:
-  * Host: `localhost`
-  * Port: `5432`
+<table>
+ <tr>
+  <th>
+   Component
+  </th>
+  <th>
+   Docker on Linux / Windows Pro
+  </th>
+  <th>
+   Docker on Windows Home
+  </th>
+ </tr>
+ <tr>
+  <td>
+   Web application
+  </td>
+  <td>
+   <a href="https://localhost">https://localhost</a>
+  </td>
+  <td>
+   https://192.168.99.100
+  </td>
+ </tr>
+ <tr>
+  <td>
+   GraphQL API Documentation
+  </td>
+  <td>
+   <a href="https://localhost/graphiql">https://localhost/graphiql</a>
+  </td>
+  <td>
+   https://192.168.99.100/graphiql
+  </td>
+ </tr>
+ <tr>
+  <td>
+   PostgreSQL Database
+  </td>
+  <td>
+   host: localhost, port: 5432
+  </td>
+  <td>
+   host: 192.168.99.100, port: 5432
+  </td>
+ </tr>
+</table>
 
 You can connect to the application for the first time with the default `admin` user. **Make sure you change its password!**
 * Login: `admin`
