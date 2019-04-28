@@ -158,7 +158,7 @@ Individual components can be accessed at the following addresses:
    <a href="https://localhost">https://localhost</a>
   </td>
   <td>
-   https://192.168.99.100
+   <a href="https://192.168.99.100">https://192.168.99.100</a>
   </td>
  </tr>
  <tr>
@@ -169,7 +169,7 @@ Individual components can be accessed at the following addresses:
    <a href="https://localhost/graphiql">https://localhost/graphiql</a>
   </td>
   <td>
-   https://192.168.99.100/graphiql
+   <a href="https://192.168.99.100/graphiql">https://192.168.99.100/graphiql</a>
   </td>
  </tr>
  <tr>
