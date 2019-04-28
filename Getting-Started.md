@@ -49,6 +49,7 @@ Install Docker Community Edition for Windows from the following the URL: [Docker
 Install Docker Toolbox for Windows from the following the URL: [Docker Toolbox for Windows](https://docs.docker.com/toolbox/overview). Once the installation is complete, proceed to the following step: [Setup Your Instance](#setup-your-instance)
 
 
+
 # Setup Your Instance
 
 ## Create Configuration File
@@ -114,18 +115,6 @@ Organization Name (eg, company) [Internet Widgits Pty Ltd]:ListOf
 Organizational Unit Name (eg, section) []:
 Common Name (e.g. server FQDN or YOUR name) []:localhost
 Email Address []:
-```
-
-## Create Docker Network
-This custom network is used to connect the different containers between each others.
-```shell
-$ docker network create listof-network
-```
-
-## Create Docker Volume
-Due to Docker compatibility issues on Windows machines, we recommend to manually create a Docker volume instead of directly mounting external folders in `docker-compose.yml`. This volume will be used to persist the data stored in the PostgreSQL database. Execute the following command.
-```shell
-$ docker volume create listof-db-volume
 ```
 
 ## Build Docker Images
