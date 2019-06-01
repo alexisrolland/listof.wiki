@@ -137,12 +137,6 @@ $ cd listof
 $ docker-compose -f docker-compose.yml -f docker-compose.dev.yml up
 ```
 
-To run containers in the background (as daemon) you can just add the argument `-d`.
-```shell
-$ cd listof
-$ docker-compose -f docker-compose.yml -f docker-compose.dev.yml up -d
-```
-
 Individual components can be accessed at the following addresses:
 <table>
  <tr>
