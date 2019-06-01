@@ -131,10 +131,16 @@ $ docker-compose build --no-cache
 # Run Your Instance
 
 ## Run Docker Containers
-To start all the Docker containers as deamons, go to the project root and execute the following command in your terminal window.
+To start all the Docker containers, go to the project root and execute the following command in your terminal window.
 ```shell
 $ cd listof
-$ docker-compose up -d
+$ docker-compose -f docker-compose.yml -f docker-compose.dev.yml up
+```
+
+To run containers in the background (as daemon) you can just add the argument `-d`.
+```shell
+$ cd listof
+$ docker-compose -f docker-compose.yml -f docker-compose.dev.yml up -d
 ```
 
 Individual components can be accessed at the following addresses:
