@@ -1,7 +1,7 @@
 [Home](/)
 
 Setup
-* [Getting Started]/Getting-Started)
+* [Getting Started](/Getting-Started)
 * [Production Deployment](alexisrolland/listof/wiki/Production-Deployment)
 
 Design
