@@ -1,7 +1,7 @@
-[Home](alexisrolland/listof/wiki)
+[Home](/)
 
 Setup
-* [Getting Started](alexisrolland/listof/wiki/Getting-Started)
+* [Getting Started]/Getting-Started)
 * [Production Deployment](alexisrolland/listof/wiki/Production-Deployment)
 
 Design
