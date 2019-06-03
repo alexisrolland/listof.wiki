@@ -11,5 +11,6 @@ Design
 * [Roles & Permissions](Roles-and-Permissions)
 
 User Guide
+* [Create a List](Create-a-List)
 * [Best Practices](Best-Practices)
 * [Known Issues](Known-Issues)
