@@ -10,4 +10,4 @@ All data warehousing projects face similar challenges to standardize data coming
 Follow the Getting Started page on the Github Wiki: [Getting Started](https://github.com/alexisrolland/listof/wiki/Getting-Started). <br>
 Videos are also available on Youtube: [ListOf Playlist](https://www.youtube.com/watch?v=yXRrzHEJEIo&list=PLBUyV209B5ULL6H6wqLnenQgdKwyMEwTM)
 
-![Example](https://github.com/alexisrolland/listof/blob/master/doc/screenshot.png?raw=true)
+[![Example](/alexisrolland/listof/blob/master/doc/screenshot.png)](/alexisrolland/listof/blob/master/doc/screenshot.png?raw=true)
