@@ -1,5 +1,6 @@
-1. In the **Edit List** page, click on the **Add Attribute** button.
-2. Give it a **Name** and a **Data Type**. It is recommended to have names in singular form and title case, ex: **Is Destroyed**. Note the data type cannot be changed once the attribute is created.
+In the **Edit List** page, click on the **Add Attribute** button.
+
+Give it a **Name** and a **Data Type**. It is recommended to have names in singular form and title case, ex: **Is Destroyed**. Note the data type cannot be changed once the attribute is created.
 
 Other properties of the attribute are optional:
 <table>
