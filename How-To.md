@@ -1,4 +1,4 @@
-1. [Create a List](/create-a-list)
+1. [Create a List](How-To#create-a-list)
 
 # Create a List
 1. Click the `Create List` button from the home page or from the application header.
