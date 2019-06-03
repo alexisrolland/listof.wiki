@@ -31,8 +31,8 @@ The following columns are automatically created in the list table:
   </tr>
 </table>
 
-![Table](/alexisrolland/listof/blob/master/doc/user_guide/create_list_table.png)
+[![Table](/alexisrolland/listof/blob/master/doc/user_guide/create_list_table.png)](/alexisrolland/listof/blob/master/doc/user_guide/create_list_table.png?raw=true)
 
 Once the table is created, queries and mutations are instantly generated in the GraphQL API.
 
-![GraphQL Queries And Mutations](/alexisrolland/listof/blob/master/doc/user_guide/create_list_graphql.png)
+[![GraphQL Queries And Mutations](/alexisrolland/listof/blob/master/doc/user_guide/create_list_graphql.png)](/alexisrolland/listof/blob/master/doc/user_guide/create_list_table.png?raw=true)
