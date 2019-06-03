@@ -35,4 +35,4 @@ The following columns are automatically created in the list table:
 
 Once the table is created, queries and mutations are instantly generated in the GraphQL API.
 
-[![GraphQL Queries And Mutations](/alexisrolland/listof/blob/master/doc/user_guide/create_list_graphql.png)](/alexisrolland/listof/blob/master/doc/user_guide/create_list_table.png?raw=true)
+[![GraphQL Queries And Mutations](/alexisrolland/listof/blob/master/doc/user_guide/create_list_graphql.png)](/alexisrolland/listof/blob/master/doc/user_guide/create_list_graphql.png?raw=true)
