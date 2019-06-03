@@ -2,7 +2,7 @@
 2. Give it a **name** and a **description**. It is recommended to have names in singular form and title case, ex: **Star Wars Planet**.
 3. Select a **User Group**. This will determine which user can see your list. **Public** user group means all users including anonymous users will see it.
 
-![Create List](doc/user_guide/create_list.png)
+![Create List](https://github.com/alexisrolland/listof/blob/master/doc/user_guide/create_list.png)
 
 Creating a list automatically creates a new table in ListOf database **public** schema. The table name is the list name converted to snake case. For instance **Star Wars Planet** creates a table **public.star_wars_planet**.
 
@@ -31,8 +31,8 @@ The following columns are automatically created in the list table:
   </tr>
 </table>
 
-![Table](doc/user_guide/create_list_table.png)
+![Table](https://github.com/alexisrolland/listof/blob/master/doc/user_guide/create_list_table.png)
 
 Once the table is created, queries and mutations are instantly generated in the GraphQL API.
 
-![GraphQL Queries And Mutations](doc/user_guide/create_list_graphql.png)
+![GraphQL Queries And Mutations](https://github.com/alexisrolland/listof/blob/master/doc/user_guide/create_list_graphql.png)
