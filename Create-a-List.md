@@ -1,10 +1,14 @@
 Click the **Create List** button from the home page or from the application header.
 
+[![Create List](/alexisrolland/listof/blob/master/doc/user_guide/create_list_1.png)](/alexisrolland/listof/blob/master/doc/user_guide/create_list_1.png?raw=true)
+
 Give it a **Name** and a **Description**. It is recommended to have names in singular form and title case, ex: **Star Wars Planet**. Select a **User Group**, this will determine which users can see your list. **Public** user group means all users including anonymous users will see the list.
 
-[![Create List](/alexisrolland/listof/blob/master/doc/user_guide/create_list.png)](/alexisrolland/listof/blob/master/doc/user_guide/create_list.png?raw=true)
+[![Create List](/alexisrolland/listof/blob/master/doc/user_guide/create_list_2.png)](/alexisrolland/listof/blob/master/doc/user_guide/create_list_2.png?raw=true)
 
 Creating a list automatically creates a new table in ListOf database **public** schema. The table name is the list name converted to snake case. For instance **Star Wars Planet** creates a table **public.star_wars_planet**.
+
+[![Create List](/alexisrolland/listof/blob/master/doc/user_guide/create_list_3.png)](/alexisrolland/listof/blob/master/doc/user_guide/create_list_3.png?raw=true)
 
 The following columns are automatically created in the list table:
 <table>
@@ -31,8 +35,6 @@ The following columns are automatically created in the list table:
   </tr>
 </table>
 
-[![Table](/alexisrolland/listof/blob/master/doc/user_guide/create_list_table.png)](/alexisrolland/listof/blob/master/doc/user_guide/create_list_table.png?raw=true)
-
 Once the table is created, queries and mutations are instantly generated in the GraphQL API.
 
-[![GraphQL Queries And Mutations](/alexisrolland/listof/blob/master/doc/user_guide/create_list_graphql.png)](/alexisrolland/listof/blob/master/doc/user_guide/create_list_graphql.png?raw=true)
+[![GraphQL Queries And Mutations](/alexisrolland/listof/blob/master/doc/user_guide/create_list_4.png)](/alexisrolland/listof/blob/master/doc/user_guide/create_list_4.png?raw=true)
