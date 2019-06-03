@@ -1,7 +1,6 @@
 1. In the **Edit List** page, click on the **Add Attribute** button.
 2. Give it a **Name** and a **Data Type**. It is recommended to have names in singular form and title case, ex: **Is Destroyed**. Note the data type cannot be changed once the attribute is created.
 
-
 Other properties of the attribute are optional:
 <table>
   <tr>
@@ -24,4 +23,12 @@ Other properties of the attribute are optional:
   </tr>
 </table>
 
+[![Create List](/alexisrolland/listof/blob/master/doc/user_guide/create_attribute.png)](/alexisrolland/listof/blob/master/doc/user_guide/create_attribute.png?raw=true)
+
 Creating an attribute automatically creates a new column in the list table. The column name is the attribute name converted to snake case. For instance **Is Destroyed** creates a column **is_destroyed** in table **public.star_wars_planet**.
+
+[![Create List](/alexisrolland/listof/blob/master/doc/user_guide/create_attribute_column.png)](/alexisrolland/listof/blob/master/doc/user_guide/create_attribute_column.png?raw=true)
+
+Once the column is created, queries and mutations are instantly updated in the GraphQL API.
+
+[![GraphQL Queries And Mutations](/alexisrolland/listof/blob/master/doc/user_guide/create_attribute_graphql.png)](/alexisrolland/listof/blob/master/doc/user_guide/create_attribute_graphql.png?raw=true)
