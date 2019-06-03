@@ -1,6 +1,32 @@
 1. [Create a List](How-To#create-a-list)
 
 # Create a List
-1. Click the `Create List` button from the home page or from the application header.
-2. Give it a `name` and a `description`. It is recommended to have names in singular form and title case (ex: My List Name).
-3. Select a `User Group`. This will determine which user can see your list. `Public` user group means all users including anonymous users will see it.
+1. Click the **Create List** button from the home page or from the application header.
+2. Give it a **name** and a **description**. It is recommended to have names in singular form and title case, ex: My List Name.
+3. Select a **User Group**. This will determine which user can see your list. `Public` user group means all users including anonymous users will see it.
+
+Creating a list automatically creates a new table in ListOf database **public** schema. The table name is the list name converted to snake case, ex: My List Name creates a table `public.my_list_name`. The following columns are automatically created in the table:
+
+<table>
+  <tr>
+    <th>Column</th><th>Type</th><th>Description</th>
+  </tr>
+  <tr>
+    <td>id</td><td>Integer</td><td>Unique identifier of the record in the list, used as a primary key.</td>
+  </tr>
+  <tr>
+    <td>created_date</td><td>Timestamp</td><td>Record created date.</td>
+  </tr>
+  <tr>
+    <td>updated_date</td><td>Timestamp</td><td>Record last updated date.</td>
+  </tr>
+  <tr>
+    <td>created_by_id</td><td>Integer</td><td>Foreign key of the user table, to indicate which user created the record.</td>
+  </tr>
+  <tr>
+    <td>updated_by_id</td><td>Integer</td><td>Foreign key of the user table, to indicate which user updated the record.</td>
+  </tr>
+  <tr>
+    <td>user_group_id</td><td>Integer</td><td>Foreign key of the user_group table, to indicate to which user group the record belongs to. This is defaulted to the list user group.</td>
+  </tr>
+</table>
