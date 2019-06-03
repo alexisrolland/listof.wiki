@@ -12,5 +12,6 @@ Design
 
 User Guide
 * [Create a List](Create-a-List)
+* [Create Attributes For a List](Create-Attributes-For-a-List)
 * [Best Practices](Best-Practices)
 * [Known Issues](Known-Issues)
