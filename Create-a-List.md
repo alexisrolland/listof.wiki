@@ -2,7 +2,7 @@ Click the **Create List** button from the home page or from the application head
 
 [![Create List](/alexisrolland/listof/blob/master/doc/user_guide/create_list_1.png)](/alexisrolland/listof/blob/master/doc/user_guide/create_list_1.png?raw=true)
 
-Give it a **Name** and a **Description**. It is recommended to have names in singular form and title case, ex: **Star Wars Planet**. Select a **User Group**, this will determine which users can see your list. **Public** user group means all users including anonymous users will see the list.
+Give it a **Name** and a **Description**. It is recommended to have names in singular form and title case, ex: **Star Wars Planet**. Select a **User Group**, this will determine which users can see the list. **Public** user group means all users including anonymous users will see the list.
 
 [![Create List](/alexisrolland/listof/blob/master/doc/user_guide/create_list_2.png)](/alexisrolland/listof/blob/master/doc/user_guide/create_list_2.png?raw=true)
 
