@@ -1,5 +1,5 @@
-1. You can access a list values from the home page, clicking on the list name; Or from the **Edit List** page, clicking on the **View Values** button.
-2. Click the **Add Value** button on the list value page.
+1. You can access the values of a list from the home page, clicking on the list name or from the **Edit List** page, clicking on the **View Values** button.
+2. Click the **Add Value** button on the list page.
 3. Fill in the attributes created for the list.
 
 [![Create List](/alexisrolland/listof/blob/master/doc/user_guide/add_value.png)](/alexisrolland/listof/blob/master/doc/user_guide/add_value.png?raw=true)
