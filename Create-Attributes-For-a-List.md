@@ -1,5 +1,5 @@
 1. In the **Edit List** page, click on the **Add Attribute** button.
-2. Give it a **Name** and a **Data Type**. It is recommended to have names in singular form and title case, ex: Name. Note the data type cannot be changed once the attribute is created.
+2. Give it a **Name** and a **Data Type**. It is recommended to have names in singular form and title case, ex: **Is Destroyed**. Note the data type cannot be changed once the attribute is created.
 
 
 Other properties of the attribute are optional:
@@ -17,6 +17,11 @@ Other properties of the attribute are optional:
     <td>Unique</td><td>Values in the attribute must be unique for the list. This property cannot be changed once the attribute is created.</td>
   </tr>
   <tr>
-    <td>Link with List</td><td>Configure this attribute to use values coming from another list.</td>
+    <td>Link with List</td><td>Configure this attribute to use values coming from another list. This will make the attribute a foreign key of the selected list table. This property cannot be changed once the attribute is created.</td>
+  </tr>
+<tr>
+    <td>Default Value</td><td>Default value to use when creating records in the list.</td>
   </tr>
 </table>
+
+Creating an attribute automatically creates a new column in the list table. The column name is the attribute name converted to snake case. For instance **Is Destroyed** creates a column **is_destroyed** in table **public.star_wars_planet**.
