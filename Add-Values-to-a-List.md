@@ -1,4 +1,4 @@
-Access the values of a list from the home page, clicking on the list name or from the **Edit List** page, clicking on the **View Values** button.
+Access the values of a list from the home page by clicking on the list name; Or from the **Edit List** page by clicking on the **View Values** button.
 
 [![Create List](/alexisrolland/listof/blob/master/doc/user_guide/add_value_1.png)](/alexisrolland/listof/blob/master/doc/user_guide/add_value_1.png?raw=true)
 
