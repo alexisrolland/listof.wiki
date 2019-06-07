@@ -1,0 +1,92 @@
+Some useful Docker commands for ListOf.
+
+# Run project
+```
+$ cd listof
+
+# Development mode
+$ docker-compose -f docker-compose.yml -f docker-compose.dev.yml up
+
+# Production mode
+$ docker-compose up
+```
+
+## Run project in background (daemon)
+```
+$ cd listof
+
+# Development mode
+$ docker-compose -f docker-compose.yml -f docker-compose.dev.yml up -d
+
+# Production mode
+$ docker-compose up -d
+```
+
+## Run a specific component
+Each component runs in a dedicated container. Provide one or several Docker Compose service names in the command.
+<table>
+  <thead>
+    <td>
+      Component
+    <td>
+    <td>
+      Docker Compose Service
+    <td>
+    <td>
+      Docker Container
+    <td>
+  </thead>
+  <tr>
+    <td>
+      Database
+    <td>
+    <td>
+      db
+    <td>
+    <td>
+      listof-db
+    <td>
+  </tr>
+  <tr>
+    <td>
+      GraphQL API
+    <td>
+    <td>
+      graphql
+    <td>
+    <td>
+      listof-graphql
+    <td>
+  </tr>
+  <tr>
+    <td>
+      Web App
+    <td>
+    <td>
+      app
+    <td>
+    <td>
+      listof-app
+    <td>
+  </tr>
+  <tr>
+    <td>
+      Web Server
+    <td>
+    <td>
+      nginx
+    <td>
+    <td>
+      listof-nginx
+    <td>
+  </tr>
+</table>
+```
+$ cd listof
+
+# Development mode, runs the database and GraphQL API only
+$ docker-compose -f docker-compose.yml -f docker-compose.dev.yml up db graphql
+
+# Production mode, runs the database and GraphQL API only
+$ docker-compose up db graphql
+```
