@@ -25,17 +25,17 @@ $ docker-compose up -d
 # Run a specific component
 Each component runs in a dedicated container. Provide one or several Docker Compose service names in the command.
 <table>
-  <thead>
-    <td>
+  <tr>
+    <th>
       Component
-    <td>
-    <td>
+    </th>
+    <th>
       Docker Compose Service
-    <td>
-    <td>
+    </th>
+    <th>
       Docker Container
-    <td>
-  </thead>
+    </th>
+  </tr>
   <tr>
     <td>
       Database
