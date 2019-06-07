@@ -11,7 +11,7 @@ $ docker-compose -f docker-compose.yml -f docker-compose.dev.yml up
 $ docker-compose up
 ```
 
-## Run project in background (daemon)
+# Run project in background (daemon)
 ```shell
 $ cd listof
 
@@ -22,7 +22,7 @@ $ docker-compose -f docker-compose.yml -f docker-compose.dev.yml up -d
 $ docker-compose up -d
 ```
 
-## Run a specific component
+# Run a specific component
 Each component runs in a dedicated container. Provide one or several Docker Compose service names in the command.
 <table>
   <thead>
@@ -89,4 +89,24 @@ $ docker-compose -f docker-compose.yml -f docker-compose.dev.yml up db graphql
 
 # Production mode, runs the database and GraphQL API only
 $ docker-compose up db graphql
+```
+
+# List running components
+```shell
+$ docker ps -a
+```
+
+# Shut down components
+```shell
+$ cd listof
+$ docker-compose down
+```
+
+# Shut down specific components
+Provide one or several [Docker Compose service names]() in the command.
+```shell
+$ cd listof
+
+# Shut down the database and GraphQL API
+$ docker-compose down db graphql
 ```
