@@ -1,7 +1,7 @@
 Some useful Docker commands for ListOf.
 
 # Run project
-```
+```shell
 $ cd listof
 
 # Development mode
@@ -12,7 +12,7 @@ $ docker-compose up
 ```
 
 ## Run project in background (daemon)
-```
+```shell
 $ cd listof
 
 # Development mode
@@ -81,7 +81,7 @@ Each component runs in a dedicated container. Provide one or several Docker Comp
     <td>
   </tr>
 </table>
-```
+```shell
 $ cd listof
 
 # Development mode, runs the database and GraphQL API only
