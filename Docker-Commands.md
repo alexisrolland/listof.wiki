@@ -39,46 +39,46 @@ Each component runs in a dedicated container. Provide one or several Docker Comp
   <tr>
     <td>
       Database
-    <td>
+    </td>
     <td>
       db
-    <td>
+    </td>
     <td>
       listof-db
-    <td>
+    </td>
   </tr>
   <tr>
     <td>
       GraphQL API
-    <td>
+    </td>
     <td>
       graphql
-    <td>
+    </td>
     <td>
       listof-graphql
-    <td>
+    </td>
   </tr>
   <tr>
     <td>
       Web App
-    <td>
+    </td>
     <td>
       app
-    <td>
+    </td>
     <td>
       listof-app
-    <td>
+    </td>
   </tr>
   <tr>
     <td>
       Web Server
-    <td>
+    </td>
     <td>
       nginx
-    <td>
+    </td>
     <td>
       listof-nginx
-    <td>
+    </td>
   </tr>
 </table>
 ```shell
@@ -103,7 +103,7 @@ $ docker-compose down
 ```
 
 # Shut down specific components
-Provide one or several [Docker Compose service names]() in the command.
+Provide one or several [Docker Compose service names](#run-a-specific-component) in the command.
 ```shell
 $ cd listof
 
