@@ -33,6 +33,9 @@ Each component runs in a dedicated container. Provide one or several Docker Comp
       Docker Compose Service
     </th>
     <th>
+      Docker Image
+    </th>
+    <th>
       Docker Container
     </th>
   </tr>
@@ -42,6 +45,9 @@ Each component runs in a dedicated container. Provide one or several Docker Comp
     </td>
     <td>
       db
+    </td>
+    <td>
+      listof-db
     </td>
     <td>
       listof-db
@@ -57,6 +63,9 @@ Each component runs in a dedicated container. Provide one or several Docker Comp
     <td>
       listof-graphql
     </td>
+    <td>
+      listof-graphql
+    </td>
   </tr>
   <tr>
     <td>
@@ -64,6 +73,9 @@ Each component runs in a dedicated container. Provide one or several Docker Comp
     </td>
     <td>
       app
+    </td>
+    <td>
+      listof-app
     </td>
     <td>
       listof-app
@@ -79,8 +91,12 @@ Each component runs in a dedicated container. Provide one or several Docker Comp
     <td>
       listof-nginx
     </td>
+    <td>
+      listof-nginx
+    </td>
   </tr>
 </table>
+
 ```shell
 $ cd listof
 
@@ -109,4 +125,35 @@ $ cd listof
 
 # Shut down the database and GraphQL API
 $ docker-compose down db graphql
+```
+
+# Force shut down specific components
+Provide one or several [Docker container names](#run-a-specific-component) in the command.
+```shell
+# Shut down the database and GraphQL API
+$ docker rm -f listof-db listof-graphql
+```
+
+# Delete database
+To delete the entire database, you can delete the Docker volume it is stored in. A new empty database will be created once you run the project again.
+```shell
+$ cd listof
+
+# Shut down the database container
+$ docker-compose down db
+
+# Delete Docker volume
+$ docker volume rm listof_db
+```
+
+# Delete Docker images
+You must [shut down the components](#shut-down-components) for which you wish to delete the image. Provide one or several [Docker image names](#run-a-specific-component) in the command.
+```shell
+$ cd listof
+
+# Shut down the database container
+$ docker-compose down db
+
+# Delete Docker image
+$ docker rmi listof-db
 ```
