@@ -3,6 +3,7 @@
 Setup
 * [Getting Started](Getting-Started)
 * [Production Deployment](Production-Deployment)
+* [Useful-Docker-Commands](Useful-Docker-Commands)
 
 Design
 * [Architecture](Architecture)
