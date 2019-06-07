@@ -1,6 +1,6 @@
 * [Components](#components)
 * [Run project](#run-project)
-* [Run project in background (daemon)](run-project-in-background-daemon)
+* [Run project in background (daemon)](#run-project-in-background-daemon)
 * [Run a specific component](#run-a-specific-component)
 * [List running components](#list-running-components)
 * [Shut down components](#shut-down-components)
