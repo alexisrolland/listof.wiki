@@ -1,4 +1,4 @@
-(#components)
+<a id="-"/>
 Each component of the architecture runs in a dedicated Docker container.
 <table>
   <tr>
@@ -106,7 +106,7 @@ $ docker-compose up -d
 ```
 
 # Run a specific component
-Provide one or several [Docker Compose service names](#component) in the command.
+Provide one or several <a href="#-">Docker Compose service names</a> in the command.
 ```shell
 $ cd listof
 
@@ -129,7 +129,7 @@ $ docker-compose down
 ```
 
 # Shut down specific components
-Provide one or several [Docker Compose service names](#components) in the command.
+Provide one or several <a href="#-">Docker Compose service names</a> in the command.
 ```shell
 $ cd listof
 
@@ -138,7 +138,7 @@ $ docker-compose down db graphql
 ```
 
 # Force shut down specific components
-Provide one or several [Docker container names](#components) in the command.
+Provide one or several <a href="#-">Docker container names</a> in the command.
 ```shell
 # Shut down the database and GraphQL API
 $ docker rm -f listof-db listof-graphql
@@ -157,7 +157,7 @@ $ docker volume rm listof_db
 ```
 
 # Delete Docker images
-You must shut down the components for which you wish to delete the image. Provide one or several [Docker image names](#components) in the command.
+You must shut down the components for which you wish to delete the image. Provide one or several <a href="#-">Docker image names</a> in the command.
 ```shell
 $ cd listof
 
