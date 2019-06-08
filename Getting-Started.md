@@ -127,7 +127,7 @@ $ docker-compose build --no-cache
 # Run Your Instance
 
 ## Run Docker Containers
-To start all the Docker containers, go to the project root and execute the following command in your terminal window.
+To start all the Docker containers in **Development** mode, go to the project root and execute the following command in your terminal window. To run Docker containers in **Production** mode, refer to the page [Production Deployment](/alexisrolland/listof/wiki/Production-Deployment).
 ```shell
 $ cd listof
 $ docker-compose -f docker-compose.yml -f docker-compose.dev.yml up
