@@ -1,4 +1,4 @@
-Each component of the architecture runs in a dedicated Docker container.
+Each [component](#component)of the architecture runs in a dedicated Docker container.
 <table>
   <tr>
     <th>
@@ -105,7 +105,7 @@ $ docker-compose up -d
 ```
 
 # Run a specific component
-Provide one or several [Docker Compose service names](#components) in the command.
+Provide one or several [Docker Compose service names](#component) in the command.
 ```shell
 $ cd listof
 
