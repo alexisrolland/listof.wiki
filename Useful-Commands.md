@@ -1,16 +1,4 @@
-* [Components](#components)
-* [Run project](#run-project)
-* [Run project in background (daemon)](#run-project-in-background-daemon)
-* [Run a specific component](#run-a-specific-component)
-* [List running components](#list-running-components)
-* [Shut down components](#shut-down-components)
-* [Shut down specific components](#shut-down-specific-components)
-* [Force shut down specific components](#force-shut-down-specific-components)
-* [Delete database](#delete-database)
-* [Delete docker images](#delete-docker-images)
-
-# Components
-Each component runs in a dedicated Docker container.
+Each component of the architecture runs in a dedicated Docker container.
 <table>
   <tr>
     <th>
@@ -83,6 +71,16 @@ Each component runs in a dedicated Docker container.
     </td>
   </tr>
 </table>
+
+* [Run project](#run-project)
+* [Run project in background (daemon)](#run-project-in-background-daemon)
+* [Run a specific component](#run-a-specific-component)
+* [List running components](#list-running-components)
+* [Shut down components](#shut-down-components)
+* [Shut down specific components](#shut-down-specific-components)
+* [Force shut down specific components](#force-shut-down-specific-components)
+* [Delete database](#delete-database)
+* [Delete docker images](#delete-docker-images)
 
 # Run project
 ```shell
