@@ -1,4 +1,5 @@
-Each [component](#component)of the architecture runs in a dedicated Docker container.
+(#components)
+Each component of the architecture runs in a dedicated Docker container.
 <table>
   <tr>
     <th>
