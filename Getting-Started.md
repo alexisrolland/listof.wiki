@@ -68,10 +68,6 @@ POSTGRES_PASSWORD=change_me
 # Parameters used by listof-graphql container
 DATABASE_URL=postgres://postgres:change_me@db:5432/listof
 SECRET_KEY=change_me
-
-# APP
-# Parameters used by listof-app container
-NODE_ENV=development
 ```
 
 ## Create SSL Certificate
