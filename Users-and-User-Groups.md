@@ -1,7 +1,7 @@
 # Data Model
 - [Users](#users)
 - [User Groups](#user-groups)
-- [User Group User](#user-group-user)
+- [User Group Membership](#user-group-membership)
 
 ![Users](https://github.com/alexisrolland/listof/blob/master/doc/users.png)
 
@@ -77,8 +77,8 @@ User groups define a set of users who can access a common scope of lists. User g
 
 
 
-# User Group User
-The table `user_group_user` is used to manage the assignment of users to user groups. When a user is associated to a user group in the `user_group_user` table, the user group `user_group_<id>` is automatically granted to the user `user_<id>` in the `pg_roles` table.
+# User Group Membership
+The table `user_group_membership` is used to manage the membership of users to user groups. When a user is linked to a user group in the `user_group_membership` table, the user group `user_group_<id>` is automatically granted to the user `user_<id>` in the `pg_roles` table.
 
 ## Table: `user_group_user`
 <table>
