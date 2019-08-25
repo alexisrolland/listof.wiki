@@ -1,7 +1,7 @@
 # ListOf
-Many analytics teams face similar challenges to
-* Standardize data coming from different source systems
-* Manage configuration data for their ETLs
+Many analytics teams face similar challenges to:
+* Standardize data coming from different source systems.
+* Manage configuration data for their ETLs.
 * Manage local referential data.
 
 This often requires to build **small dimension tables, lists of values or mappings**. It is frequent to do it in spreadsheets or directly in your database but as your project grows those can quickly become unmanageable...
