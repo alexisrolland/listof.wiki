@@ -17,6 +17,7 @@ User Guide
 * [Create Attributes For a List](Create-Attributes-For-a-List)
 * [Add Values To a List](Add-Values-to-a-List)
 * [Download and Upload CSV](Download-and-Upload-CSV)
+* [Backup & Restore Data](Backup-and-Restore-Data)
 
 FAQ
 * [Known Issues](Known-Issues)
