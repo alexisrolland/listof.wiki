@@ -1,5 +1,10 @@
 # ListOf
-Many analytics teams face similar challenges to standardize data coming from different source systems, manage configuration data for their ETLs or local referential data. This often requires to manage **small dimension tables, lists of values or mappings**. It is frequent to do it in spreadsheets but as your project grows those can quickly become unmanageable...
+Many analytics teams face similar challenges to
+* Standardize data coming from different source systems
+* Manage configuration data for their ETLs
+* Manage local referential data.
+
+This often requires to build **small dimension tables, lists of values or mappings**. It is frequent to do it in spreadsheets or directly in your database but as your project grows those can quickly become unmanageable...
 
 **ListOf provides a simple and flexible solution to manage configuration data aka lists of values**.
 In particular:
