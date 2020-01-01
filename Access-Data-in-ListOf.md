@@ -2,9 +2,9 @@ Data created in ListOf can be accessed in two ways:
 * Directly from ListOf database using an ODBC or JDBC connection
 * Over http from the GraphQL API
 
-# Via ODBC
+# Using Python via ODBC
 Here is an example how to connect to ListOf database in Python via ODBC. It requires the package [pyodbc](https://github.com/mkleehammer/pyodbc).
-```
+```python
 import pyodbc
 
 # Set connection string
