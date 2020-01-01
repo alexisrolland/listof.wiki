@@ -10,7 +10,7 @@ import pyodbc
 # Set connection string
 login = 'postgres'
 password = 'change_me'
-connection_string = 'driver={PostgreSQL Unicode};server=10.0.75.0;port=5432;database=listof;'
+connection_string = 'driver={PostgreSQL Unicode};server=localhost;port=5432;database=listof;'
 connection_string = f'{connection_string}uid={login};'
 connection_string = connection_string = f'{connection_string}pwd={password};'
 
@@ -24,4 +24,32 @@ cursor = connection.cursor()
 cursor.execute("select 'Hello World';")
 row = cursor.fetchone()
 print(row)
+```
+
+# Using Python via Http
+Here is an example how to fetch data from ListOf GraphQL API in Python via http. It requires the package [requests](https://requests.readthedocs.io/en/master/). Note if the list belongs to the **Public** user group, the http request can be executed without authentication. If the list belongs to another user group, you must first authenticate with a user and provide the token in the header of the http request.
+
+
+**Example without authentication**
+```python
+import requests
+
+url = "http://localhost:5432/graphql"
+headers = {'Content-Type': 'application/json'}
+payload = {'query': '{allMyLists{nodes{id,myAttribute}}}'} # Some dummy GraphQL query
+response = requests.post(url, headers=headers, json=payload)
+data = response.json()
+print(data)
+```
+
+**Example with authentication**
+```python
+import requests
+
+url = "http://localhost:5432/graphql"
+headers = {'Content-Type': 'application/json'}
+payload = {'query': '{allMyLists{nodes{id,myAttribute}}}'} # Some dummy GraphQL query
+response = requests.post(url, headers=headers, json=payload)
+data = response.json()
+print(data)
 ```
