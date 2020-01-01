@@ -27,7 +27,7 @@ print(row)
 ```
 
 # Using Python via Http
-Here is an example how to fetch data from ListOf GraphQL API in Python via http. It requires the package [requests](https://requests.readthedocs.io/en/master/). Note if the list belongs to the **Public** user group, the http request can be executed without authentication. If the list belongs to another user group, you must first authenticate with a user and provide the token in the header of the http request.
+Here is an example how to fetch data from ListOf GraphQL API in Python via http. It requires the package [requests](https://requests.readthedocs.io/en/master/). Note if the list belongs to the **Public** user group, the http request can be executed without authentication. If the list belongs to another user group, you must first authenticate with a user and provide the token in the header of the following request.
 
 
 **Example without authentication**
@@ -46,8 +46,16 @@ print(data)
 ```python
 import requests
 
+# Get token
 url = "http://localhost:5432/graphql"
 headers = {'Content-Type': 'application/json'}
+payload = {'query': 'mutation{authenticateUser(input:{userEmail:"a@b.com",userPassword:"123"}){sysToken}}'} # Mutation to authenticate user
+response = requests.post(url, headers=headers, json=payload)
+data = response.json()
+token = data['data']['authenticateUser']['sysToken']
+headers['Authorization'] = 'Bearer ' + token 
+
+# Get data
 payload = {'query': '{allMyLists{nodes{id,myAttribute}}}'} # Some dummy GraphQL query
 response = requests.post(url, headers=headers, json=payload)
 data = response.json()
